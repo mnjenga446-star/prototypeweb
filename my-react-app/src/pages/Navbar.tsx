@@ -18,7 +18,7 @@ export default function Navbar() {
           {/* Logo */}
           <div className="flex items-center">
             <a href="/">
-              <img src="/logo.png" alt="Limuru Fresh Dairy" className="h-16" />
+              <img src="/assets/logo.png" alt="Limuru Fresh Dairy" className="h-16" />
             </a>
           </div>
 
